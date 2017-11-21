@@ -1,0 +1,23 @@
+## Copy text to clipboard
+
+Initial setup for iTerm:
+
+* Go to iTerm preferences.
+* Under the **General** settings, enable **Applications in terminal may access clipboard**.
+
+Copy text to clipboard:
+
+* Switch to visual mode: `ctl + b [`
+* Navigate the cursor to the beginning of the text you want to copy.
+* Enter the highlight mode: `spacebar`
+* Navigate the cursor to the end of the text you want to copy
+* Copy the text to the clipboard: `enter`
+* Paste the text as normal (`cmd + v`) in any other app (including `iTerm`) or paste it using tmux: `ctl + b ]`.
+
+## Resize split panes
+
+`ctl + b esc arrow-key`
+
+## Fullscreen a split pane (zoom)
+
+`ctl + b z`
