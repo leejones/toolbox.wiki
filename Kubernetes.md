@@ -1,6 +1,4 @@
-Tools and Services for Kubernetes
-
-Items are mostly in alphabetical order.
+Tools and Services for Kubernetes. Items are mostly in alphabetical order.
 
 ## Delivery
 
