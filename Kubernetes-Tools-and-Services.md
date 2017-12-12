@@ -1,6 +1,16 @@
+Items are mostly in alphabetical order.
+
 ## Delivery
 
-Tools/Services that support continuous delivery and deployment.
+Tools/Services that support continuous delivery and continuous deployment.
 
 * [Shopify's kubernetes-deploy](https://github.com/Shopify/kubernetes-deploy) - a tool for managing automated deployments with support templating, encrypted secrets, and feedback when deploys fail [video demo from Aug 2017 SIG Apps](https://youtu.be/hn23Z-vL_cM?list=PL69nYSiGNLP2LMq7vznITnpd2Fk1YIZF3&t=99)
 
+## Development
+
+* [Draft](https://github.com/Azure/draft) - Draft makes it easy to build applications that run on Kubernetes. Draft targets the "inner loop" of a developer's workflow: as they hack on code, but before code is committed to version control. It’s like heroku buildpacks + helm.
+* [Telepresence](https://www.telepresence.io) - Local development experience of services running in Kubernetes - allows you to develop against a bunch of services without having to run them all on your laptop
+
+## Miscellaneous
+
+* [Brigade](https://github.com/Azure/brigade) - Build event based workflows that use Kubernetes jobs
