@@ -1,3 +1,5 @@
+Tools and Services for Kubernetes
+
 Items are mostly in alphabetical order.
 
 ## Delivery
@@ -14,3 +16,9 @@ Tools/Services that support continuous delivery and continuous deployment.
 ## Miscellaneous
 
 * [Brigade](https://github.com/Azure/brigade) - Build event based workflows that use Kubernetes jobs
+
+
+## Secrets
+
+* Bitnami’s [sealed-secrets](https://github.com/bitnami/sealed-secrets) - allow you to keep the encrypted secrets in git, adds a customer controller to the cluster to encrypt/decrypt
+* Shopify’s [kubernetes-deploy](https://github.com/Shopify/kubernetes-deploy) uses [EJSON](https://github.com/Shopify/ejson) (encrypted JSON, also made by Shopfiy)
