@@ -14,6 +14,7 @@ Tools/Services that support continuous delivery and continuous deployment.
 ## Miscellaneous
 
 * [Brigade](https://github.com/Azure/brigade) - Build event based workflows that use Kubernetes jobs
+* [Kubeapps](https://kubeapps.com) - a tool that installs a helm, kubeless, sealed secrets, and a web UI for managing helm charts and kubeless functions.
 
 
 ## Secrets
