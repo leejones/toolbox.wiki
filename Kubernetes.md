@@ -1,5 +1,9 @@
 Tools and Services for Kubernetes. Items are mostly in alphabetical order.
 
+## Cluster Management
+
+* [Techtonic](https://coreos.com/tectonic/) - automated cluster management with multi-cloud capabilities
+
 ## Delivery
 
 Tools/Services that support continuous delivery and continuous deployment.
