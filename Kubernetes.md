@@ -29,3 +29,7 @@ Tools/Services that support continuous delivery and continuous deployment.
 
 * Bitnami’s [sealed-secrets](https://github.com/bitnami/sealed-secrets) - allow you to keep the encrypted secrets in git, adds a customer controller to the cluster to encrypt/decrypt
 * Shopify’s [kubernetes-deploy](https://github.com/Shopify/kubernetes-deploy) uses [EJSON](https://github.com/Shopify/ejson) (encrypted JSON, also made by Shopfiy)
+
+## Talks
+
+* StackPointCloud has a great [YouTube channel](https://www.youtube.com/user/StackPointCloud/videos) with videos from various Kubernetes meetups and events
