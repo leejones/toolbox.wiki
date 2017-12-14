@@ -33,3 +33,7 @@ Tools/Services that support continuous delivery and continuous deployment.
 ## Talks
 
 * StackPointCloud has a great [YouTube channel](https://www.youtube.com/user/StackPointCloud/videos) with videos from various Kubernetes meetups and events
+
+## Training
+
+* Heptio [offers](https://heptio.com/services/training/) online and on-site training
