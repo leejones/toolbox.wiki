@@ -21,6 +21,12 @@ Tools/Services that support continuous delivery and continuous deployment.
 * [Heptio Ark](https://github.com/heptio/ark) - tool for cluster disaster recovery
 * [Kubeapps](https://kubeapps.com) - a tool that installs a helm, kubeless, sealed secrets, and a web UI for managing helm charts and kubeless functions.
 
+## Operators
+
+> An Operator is an application-specific controller that extends the Kubernetes API to create, configure and manage instances of complex stateful applications on behalf of a Kubernetes user... An Operator represents human operational knowledge in software to reliably manage an application.
+
+-- https://coreos.com/operators/
+
 ## RBAC
 
 * [audit2rbac](https://github.com/liggitt/audit2rbac) - converts audit logs into RBAC roles
