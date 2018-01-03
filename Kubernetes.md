@@ -1,5 +1,9 @@
 Tools and Services for Kubernetes. Items are mostly in alphabetical order.
 
+## Case Studies
+
+* The [launch](https://cloudplatform.googleblog.com/2016/09/bringing-Pokemon-GO-to-life-on-Google-Cloud.html) of Pokemon Go to millions of users on GKE.
+
 ## Cluster Management
 
 * [Techtonic](https://coreos.com/tectonic/) - automated cluster management with multi-cloud capabilities
