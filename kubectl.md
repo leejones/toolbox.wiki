@@ -13,4 +13,4 @@ Documents a resource and it's fields.
 ## Resources
 
 * Jordan Liggitt's [Stupid Kubectl Tricks](https://schd.ws/hosted_files/kccncna17/de/Stupid%20Kubectl%20Tricks.pdf)
-* [kubectx](https://github.com/ahmetb/kubectx) Fast way to switch between clusters and namespaces in kubectl
+* [kubectx](https://github.com/ahmetb/kubectx) - a fast way to switch between clusters and namespaces in kubectl
