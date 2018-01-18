@@ -19,10 +19,13 @@ Tools/Services that support continuous delivery and continuous deployment.
 * [Draft](https://github.com/Azure/draft) - Draft makes it easy to build applications that run on Kubernetes. Draft targets the "inner loop" of a developer's workflow: as they hack on code, but before code is committed to version control. It’s like heroku buildpacks + helm.
 * [Telepresence](https://www.telepresence.io) - Local development experience of services running in Kubernetes - allows you to develop against a bunch of services without having to run them all on your laptop
 
+## Disaster Recovery
+
+* [Heptio Ark](https://github.com/heptio/ark) - tool for cluster disaster recovery
+
 ## Miscellaneous
 
 * [Brigade](https://github.com/Azure/brigade) - Build event based workflows that use Kubernetes jobs
-* [Heptio Ark](https://github.com/heptio/ark) - tool for cluster disaster recovery
 * [Kubeapps](https://kubeapps.com) - a tool that installs a helm, kubeless, sealed secrets, and a web UI for managing helm charts and kubeless functions.
 
 ## Operators
