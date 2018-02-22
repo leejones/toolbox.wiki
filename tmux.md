@@ -1,3 +1,15 @@
+## Send keyboard input to all panes within a window
+
+```
+ctl + b :
+setw synchronize-panes on
+clear history
+```
+
+-- base on https://stackoverflow.com/questions/16325449/how-to-send-a-command-to-all-panes-in-tmux
+
+To disable, run the same commands but swap `on` with `off`.
+
 ## Copy text to clipboard
 
 Initial setup for iTerm:
