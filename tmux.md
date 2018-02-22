@@ -3,7 +3,6 @@
 ```
 ctl + b :
 setw synchronize-panes on
-clear history
 ```
 
 -- based on https://stackoverflow.com/questions/16325449/how-to-send-a-command-to-all-panes-in-tmux
