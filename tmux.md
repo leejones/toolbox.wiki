@@ -1,3 +1,13 @@
+## Use previous buffers
+
+Bring up a list of recent buffers:
+
+```
+ctl + b =
+```
+
+Highlighting one and pressing enter will send the contents to the screen.
+
 ## Send keyboard input to all panes within a window
 
 ```
@@ -16,7 +26,7 @@ Initial setup for iTerm:
 * Go to iTerm preferences.
 * Under the **General** settings, enable **Applications in terminal may access clipboard**.
 
-Copy text to clipboard:
+Copy text from buffer to clipboard:
 
 * Switch to visual mode: `ctl + b [`
 * Navigate the cursor to the beginning of the text you want to copy.
