@@ -1,3 +1,19 @@
+## Helpful shell settings for scripts
+
+```
+set -o errexit
+set -o errtrace
+set -o nounset
+set -o pipefail
+```
+
+* `errexit` - Exit immediately if a command exits with a non-zero status.
+* `errtrace` - If set, the ERR trap is inherited by shell functions.
+* `nounset` - Treat unset variables as an error when substituting.
+* `pipefail` - the return value of a pipeline is the status of the last command to exit with a non-zero status, or zero if no command exited with a non-zero status
+
+There's more details on why to use these settings in [Safer bash scripts with 'set -euxo pipefail'](https://vaneyckt.io/posts/safer_bash_scripts_with_set_euxo_pipefail/).
+
 ## Debug a script
 
 Prints out the commands as they run. Is helpful for finding the line where the scripts errors or slows down etc:
