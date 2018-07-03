@@ -42,3 +42,7 @@ Copy text from buffer to clipboard:
 ## Fullscreen a split pane (zoom)
 
 `ctl + b z`
+
+## Jump to previously used pane
+
+`ctl + b ;`
