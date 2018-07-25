@@ -1,3 +1,13 @@
+## Opening multiple files with xargs
+
+To open multiple files without messing up STDIN on your terminal, use `xargs -o` (on OSX/BSD):
+
+```
+ls -1 | xargs -o vim
+```
+
+--source https://superuser.com/a/427881
+
 ## Recording keystrokes for playback
 
 This is useful for performing the same edit in multiple places.
