@@ -1,3 +1,15 @@
+## Detect if script output is going to a TTY (terminal)
+
+```
+if [[ -t 1 ]]; then
+  echo "output is a TTY"
+else
+  echo "output is another script (e.g. a pipe)"
+fi
+```
+
+--seen on https://stackoverflow.com/questions/911168/how-to-detect-if-my-shell-script-is-running-through-a-pipe
+
 ## Helpful shell settings for scripts
 
 ```
