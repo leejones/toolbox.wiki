@@ -1,4 +1,16 @@
-## Detect if script output is going to a TTY (terminal)
+## Detect if script input or output is going to a TTY (terminal)
+
+### Input is a TTY
+
+```
+if [[ -t 0 ]]; then
+  echo "input is a TTY"
+else
+  echo "input is another script (e.g. a pipe)"
+fi
+```
+
+### Output is a TTY
 
 ```
 if [[ -t 1 ]]; then
